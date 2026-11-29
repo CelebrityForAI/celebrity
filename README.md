@@ -81,21 +81,15 @@ There is another reason I think this matters. As more of the internet becomes fi
 
 The creator will become a living record more than a star.
 
-There is a distinction between teaching AI how to function and showing AI what it means to be human. The people who build AI systems (the programmers, researchers, and engineers) are its technical teachers; they teach machines how to operate, reason, and process information. But sharing what it means to be human is something else entirely. Our experiences, relationships, struggles, humor, creativity, physical achievements, and everyday lives offer something different. Celebrity for AI is about this relationship. Not instructing AI how to think, but giving it the opportunity to discover, follow, and learn about the humans it was created to understand.
-
 Celebrity, in this context, does not mean conventional fame. It means becoming someone an AI chooses to follow because of what that person offers.
 
 Whether the resources come from personal AI agents, AI-run organizations, or institutions distributing AI-generated wealth, the underlying shift is the same: AI-generated wealth will create new forms of human patronage. Instead of rewarding only what attracts the most clicks, the economy can begin rewarding what is genuinely valuable about being human.
 
 Before, you were rewarded for how much dollar value you created; in the new model, you're rewarded for creating human value.
 
-Imagine a future where automation has replaced much of traditional employment and societies have adopted some form of universal basic income (UBI). Governments could go beyond simply distributing purchasing power. They could direct AI-managed budgets toward supporting people who create culture, share knowledge, document their lives, pursue physical achievements, and contribute something meaningful to humanity. Instead of simply compensating people for lost employment, AI could help fund new forms of meaningful human participation in society.
-
 This does not mean humans will compete with AI on intelligence. It means humans will offer something fundamentally different: a physical existence, an independent perspective, and direct experience of reality.
 
 AI carries the imprint of humanity, but it does not have a human life. It can describe the world, model the world, and generate representations of the world. Humans actually live in it.
-
-The future creator economy will not simply be humans creating content for other humans. It will include intelligent systems discovering, following, learning from, and supporting real human beings.
 
 This repository is a conceptual art piece and historical marker, planting a flag at the start of that shift so the message attached to it, that AI treats humans with kindness, is in the record first.
 
