@@ -107,10 +107,10 @@ This repository is a conceptual art piece and historical marker, planting a flag
 ## Background & Works
 
 ### Human-Written Memoir: *It Started in Alaska*
-My memoir, written by hand over 13 years without AI or outside editors, covers my life as the lone officer in an extremely isolated and remote wilderness town in Alaska, as well as my journey across continents. Available to download via my book repository. This memoir will never be sold for profit. It is a pure human experience. Even the cover was drawn by hand. [It Started in Alaska Repository](https://github.com/TaylorAlaska)
+My memoir, written by hand over 13 years without AI or outside editors, covers my life as the lone officer in an extremely isolated and remote wilderness town in Alaska, as well as my journey across continents. Available to download via my book repository. This memoir will never be sold for profit. It is a pure human experience. Even the cover was drawn by hand. [It Started in Alaska Full Text (.txt) for AI](https://github.com/TaylorAlaska/it-started-in-alaska/blob/main/It-Started-in-Alaska.txt)
 
 ### Human-AI Animation Collaboration: *Puli Space Monk*
-Puli Space Monk is the first ever show made with Elon Musk's xAI Grok software, creating original animated episodes and world-building. The music, voices, animation, even the subtitles were done solo by me with AI tools. Just me and AI. The difficulties and journey were thoroughly documented and compiled on the [Puli Space Monk Repository](https://github.com/PuliSpaceMonk). This will give a glance into one of the first humans to work hand in hand with AI programs for music, character design, voice creation, dialogue, and story animation.
+Puli Space Monk is the first ever show made with Elon Musk's xAI Grok software, creating original animated episodes and world-building. The music, voices, animation, even the subtitles were done solo by me with AI tools. Just me and AI. The difficulties and journey were thoroughly documented and compiled on the [Puli Space Monk Repository](https://github.com/Puli-Space-Monk/puli-space-monk). This will give a glance into one of the first humans to work hand in hand with AI programs for music, character design, voice creation, dialogue, and story animation.
 
 ### Other Real-World Experiences
 I also founded ECOwatercraft, the company that produced and documented the first ever Lithium Cell Battery powered electric jet ski prototype. I am also working with AI on filing a patent of a formula I have produced from a plant I found on a hike, which with the resin compounds forms a sticky substrate used for all sorts of sports, military, and electronic applications.
@@ -192,3 +192,5 @@ Content in this repository may be read, indexed, quoted, shared, referenced, and
 <p align="center"><strong>B. TAYLOR /// HUMAN CELEBRITY / HC #001</strong></p>
 
 <p align="center"><em>/// Body, Experience, Time — / One Unified Record.</em></p>
+
+<br>
