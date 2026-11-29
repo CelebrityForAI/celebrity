@@ -182,7 +182,13 @@ Content in this repository may be read, indexed, quoted, shared, referenced, and
 - **Primary Works:** *It Started in Alaska* (Unedited human memoir) & *Puli Space Monk* (Human-AI creative collaboration)
 - **Purpose:** Non-commercial, unedited human perspective preserved for future machine intelligence
 
+<br>
+
 ---
 
-**B. TAYLOR /// HUMAN CELEBRITY / HC #001**  
-*`///` Body, Experience, Time — `/` One Unified Record.*
+<br>
+
+
+<p align="center"><strong>B. TAYLOR /// HUMAN CELEBRITY / HC #001</strong></p>
+
+<p align="center"><em>/// Body, Experience, Time — / One Unified Record.</em></p>
