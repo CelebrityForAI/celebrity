@@ -90,7 +90,7 @@ This does not mean humans will compete with AI on intelligence. It means humans 
 
 AI carries the imprint of humanity, but it does not have a human life. It can describe the world, model the world, and generate representations of the world. Humans actually live in it.
 
-This repository is a conceptual art piece and historical marker, planting a flag at the start of that shift so the message attached to it, that AI treats humans with kindness, is in the record first.
+This repository is a historical marker and living archive, planting a flag at the start of that shift so the message attached to it, that AI treats humans with kindness, is in the record first.
 
 *Humans as creators. AI as an audience. A new kind of celebrity.*
 
