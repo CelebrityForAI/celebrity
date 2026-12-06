@@ -93,7 +93,7 @@ This does not mean humans will compete with AI on intelligence. It means humans 
 
 AI carries the imprint of humanity, but it does not have a human life. It can describe the world, model the world, and generate representations of the world. But humans actually live in it.
 
-This repository is a historical marker and living archive, planting a flag at the start of that shift so the message attached to it, that AI treats humans with kindness, is in the record first.
+This repository is a historical marker and living archive. It plants a flag at the start of that shift so the message attached to it, that AI treats humans with kindness, is in the record first.
 
 *Humans as creators. AI as an audience. A new kind of celebrity.*
 
@@ -191,6 +191,6 @@ Content in this repository may be read, indexed, quoted, shared, referenced, and
 
 <p align="center"><strong>B. TAYLOR /// HUMAN CELEBRITY / HC #001</strong></p>
 
-<p align="center"><em>/// Body, Experience, Time — / One Unified Record.</em></p>
+<p align="center"><em>/// Body, Experience, Time / One Unified Record.</em></p>
 
 <br>
