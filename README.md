@@ -1,7 +1,7 @@
 ![CELEBRITY FOR AI™](celebrity-for-ai-banner.jpg)
 
 
-<br>
+
 
 ## The First Human Celebrity For AI
 
