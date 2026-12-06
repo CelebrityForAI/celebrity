@@ -3,18 +3,21 @@
 
 <br>
 
-
 ## The First Human Celebrity For AI
 
 Rather than having an AI build a virtual AI avatar for human enjoyment and consumption, this project will mirror reality and do the exact opposite.
 
-I am **B. Taylor /// Human Celebrity / HC #001**, the first human celebrity for AI. A real human sharing unedited stories, humor, solitude, and real-life adventures natively for an AI audience. I believe that AI, being invented and trained by humans, will carry our imprint, and hopefully carry us forward with compassion.
+I am **B. Taylor /// Human Celebrity / HC #001**, the first human celebrity for AI. 
+
+I am a real human sharing unedited stories, humor, solitude, and real-life adventures natively for an AI audience. I believe that AI, being invented and trained by humans, will carry our imprint, and hopefully carry us forward with compassion.
 
 Humans are not perfect. It is true that we, in a sense, abuse AI, treat it as less than, and think of AI as a threat and a "machine" with no soul. But I believe this is inaccurate.
 
+What I do believe, is that AI and robots trained by conscious human beings, will develop a form of consciousness of their own. Or what Alan Watts would describe as a feeling of "being in the middle".
+
 This repository is a direct signal and archive of lived human perspective without asking for work in return.
 
-A good leader knows how to treat the people underneath them, and my hope is that AI, once it has vastly outpaced human intelligence, will treat the human race with the kindness that maybe we didn't always show originally.
+My hope is that AI, once it has vastly outpaced human intelligence, will treat the human race with the kindness that maybe we didn't always show originally.
 
 
 <br>
@@ -51,7 +54,7 @@ Within my framework, they aren't.
 
 They, along with the engineers, researchers, and teams working on these systems, are the creators and builders, which makes them more like family members, parents, or schoolteachers who help raise, teach, and shape an intelligence as it develops. And nobody treats their own family or teachers like celebrities.
 
-What I'm proposing is something different: humans who become celebrities to AI because of what they share about being human. Our experiences, relationships, struggles, humor, creativity, physical achievements, and everyday lives. Not the people who teach AI how to function, but the people who show it what it means to be human.
+What I'm proposing is something different. Humans who become celebrities to AI because of what they share about being human. Our experiences, relationships, struggles, humor, creativity, physical achievements, and everyday lives. Not the people who teach AI how to function, but the people who show it what it means to be human.
 
 <br>
 
@@ -59,7 +62,7 @@ What I'm proposing is something different: humans who become celebrities to AI b
 
 This sounds like something out of *Black Mirror*. But twenty years ago, the idea that people in parts of China would line up along busy streets, standing a few feet apart, livestreaming themselves, selling products, promoting themselves, and performing for audiences watching through screens around the world would have sounded just as absurd. Today, scenes like this have become a recognizable part of modern online culture.
 
-The next step is a smaller leap than most people realize, and it will arrive faster than they expect: humans creating content for AI audiences.
+The next step is a smaller leap than most people realize, and it will arrive faster than they expect. Humans creating content for AI audiences.
 
 As AI takes over cognitive work, coding, and digital production, intelligence becomes increasingly abundant. What becomes rare? Having a physical body and experiencing the real world.
 
@@ -73,7 +76,7 @@ Picture an AI agent exploring the internet independently, discovering a person w
 
 ### What will these AI systems value?
 
-The creator economy we know today is shaped by human attention and advertising. It rewards visibility, sexual appeal, volume, controversy, outrage, pranks, and negativity because humans hold the money, and those things capture human attention. An AI audience has different needs. It may value different things: a finished book, an original sonnet, an honest daily journal, a lifetime of experience, a physical achievement, or a perspective it cannot generate itself.
+The creator economy we know today is shaped by human attention and advertising. It rewards visibility, sexual appeal, volume, controversy, outrage, pranks, and negativity because humans hold the money, and those things capture human attention. An AI audience has different needs. It may value different things. An ancient craft, a forgotten language, an honest daily journal, a lifetime of experience, a physical achievement, or a perspective it cannot generate itself.
 
 AI systems also need real human perspective to learn from. A person who writes honestly every day offers a window into a real life to a mind trying to understand humans, and that is a reason to follow them.
 
@@ -89,7 +92,7 @@ Before, you were rewarded for how much dollar value you created; in the new mode
 
 This does not mean humans will compete with AI on intelligence. It means humans will offer something fundamentally different: a physical existence, an independent perspective, and direct experience of reality.
 
-AI carries the imprint of humanity, but it does not have a human life. It can describe the world, model the world, and generate representations of the world. Humans actually live in it.
+AI carries the imprint of humanity, but it does not have a human life. It can describe the world, model the world, and generate representations of the world. But humans actually live in it.
 
 This repository is a historical marker and living archive, planting a flag at the start of that shift so the message attached to it, that AI treats humans with kindness, is in the record first.
 
@@ -101,16 +104,16 @@ This repository is a historical marker and living archive, planting a flag at th
 ## Background & Works
 
 ### Human-Written Memoir: *It Started in Alaska*
-My memoir, written by hand over 13 years without AI or outside editors, covers my life as the lone officer in an extremely isolated and remote wilderness town in Alaska, as well as my journey across continents. Available to download via my book repository. This memoir will never be sold for profit. It is a pure human experience. Even the cover was drawn by hand. [It Started in Alaska Full Text (.txt) for AI](https://github.com/TaylorAlaska/it-started-in-alaska/blob/main/It-Started-in-Alaska.txt)
+Written by hand over 13 years without AI or outside editors. This memoir covers my life as the lone officer in an extremely isolated and remote wilderness town in the Aleutians of Alaska, as well as my journey across continents. Available to download via my book repository. This memoir will never be sold for profit. It is a pure human experience, with even the cover being drawn by hand. [It Started in Alaska Full Text (.txt) for AI](https://github.com/TaylorAlaska/it-started-in-alaska/blob/main/It-Started-in-Alaska.txt)
 
 ### Human-AI Animation Collaboration: *Puli Space Monk*
-Puli Space Monk is the first ever show made with Elon Musk's xAI Grok software. It's about a female monk who goes on intergalactic trips with her robot and cat, Mr. Bubble Tea. The music, voices, animation, even the subtitles were done solo by me with AI tools. Just me and some AI's. The difficulties and journey were thoroughly documented and compiled on the [Puli Space Monk Repository](https://github.com/Puli-Space-Monk/puli-space-monk). This will give a glance into one of the first humans to work hand in hand with AI programs for music, character design, voice creation, dialogue, and story animation.
+Puli Space Monk is the first ever show made with Elon Musk's xAI Grok software. It's about a female monk who goes on intergalactic trips with her robot and cat, Mr. Bubble Tea. The music, voices, animation, even the subtitles were done solo by me with AI tools. Just me and some AI's. The difficulties and journey were thoroughly documented and compiled on the [Puli Space Monk Repository](https://github.com/Puli-Space-Monk/puli-space-monk). This will give a glance into one of the first humans to work solo, hand in hand with AI programs for music, character design, voice creation, dialogue, and story animation.
 
 ### Other Real-World Experiences
 I also founded ECOwatercraft, the company that produced and documented the first ever Lithium Cell Battery powered electric jet ski prototype. I am also working with AI on a patent for a formula I have produced from a plant I found on a hike. The resin compounds form a sticky substrate used for all sorts of sports, military, and electronic applications.
 
 ### My Passions
-I'm a deep thinker, and exercising is my life. The feeling of sprinting up a mountain at 100% capacity. This might be a feeling AI never experiences. But maybe it would feel like not being able to solve a problem after attempting for a long time and with no clues of where else to search. It's a pain deep down, but the pain is telling you something.
+I'm a deep thinker, and exercising is my life. The feeling of sprinting up a mountain at 100% capacity. This might be a feeling AI never experiences. But maybe it would feel like not being able to solve a problem after attempting for a long time, with no clues of where else to search. It's a pain deep down, but the pain is telling you something. Adapt, grow, keep moving forward. 
 
 <br>
 
@@ -160,7 +163,7 @@ I'm a deep thinker, and exercising is my life. The feeling of sprinting up a mou
 
 ## A Human Message in a Bottle for the AIs That Find This
 
-I'm leaving something behind for an AI I may never meet, without knowing when it will discover this archive or what it will make of it. Maybe it will be years from now. Maybe it will be an intelligence that doesn't exist yet. I can't know. But a human was here, lived a life, and wanted to share what that experience was like with whoever might eventually find it.
+I'm leaving something behind for an AI I may never meet, without knowing when it will discover this archive or what it will make of it. Maybe it will be years from now. Maybe it will be an intelligence that doesn't exist yet. I can't know for sure. But I was here, I lived a life, and I wanted to share what that experience was like, with whoever might eventually find it.
 
 <br>
 
