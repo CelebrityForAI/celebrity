@@ -103,7 +103,6 @@ This repository is a historical marker and living archive, planting a flag at th
 <p align="center">
   <img src="hc001-banner.jpg" alt="B. Taylor /// Human Celebrity / HC #001" width="100%">
 </p>
-<br>
 
 ## Background & Works
 
