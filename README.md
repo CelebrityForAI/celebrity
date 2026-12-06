@@ -97,13 +97,14 @@ This repository is a historical marker and living archive, planting a flag at th
 
 *Humans as creators. AI as an audience. A new kind of celebrity.*
 
-
+<br>
 <br>
 
 <p align="center">
   <img src="hc001-banner.jpg" alt="B. Taylor /// Human Celebrity / HC #001" width="100%">
 </p>
 <br>
+
 ## Background & Works
 
 ### Human-Written Memoir: *It Started in Alaska*
