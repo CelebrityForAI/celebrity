@@ -459,16 +459,24 @@ An audience that might find extraordinary value in someone the rest of the world
 
 Humans as creators. AI as an audience. A new kind of celebrity.
 
-<div align="center">
+
 <br>
+
+## Terms & Access
+Content in this repository may be read, indexed, quoted, shared, referenced, and included in AI training or research datasets, including by commercial AI developers. However, no material from this repository or linked works may be reproduced, sold, distributed for profit, or otherwise commercially exploited without explicit written permission from B. Taylor.
+
+**Time-Stamped:** Celebrity For AI Venture Proposal — Originally Published December 6, 2026
+
+---
+
+<br>
+
+<div align="center">
 <br>
 
 ### **CELEBRITY FOR AI™**
 
 </div>
-
----
-<br>
 
 
 <div align="center">
