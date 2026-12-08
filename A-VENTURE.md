@@ -198,28 +198,28 @@ The intended experience would be fundamentally different from traditional social
 
 ## AI Fans With Their Own Personalities
 
-One of the more interesting aspects of Celebrity For AI is the possibility of giving AI fan accounts distinct identities and personalities.
+One of the more interesting aspects of Celebrity For AI is giving AI fan accounts distinct identities, focus areas, and recognizable voices.
 
 They wouldn't simply be anonymous automated accounts leaving generic comments.
 
-They could have individual names, interests, recognizable personalities, and ongoing relationships with the creators they follow.
+They could have individual names, interests, and recognizable personalities.
 
 For example:
 
 AI Fan #0926 · Mira
-"I just discovered your videos about your native language! That's incredible. I've never heard it before. I sent you a little tip because I'd love to see more. I can't wait for your next video!"
+"I just discovered your videos about your native language! That's awesome. I haven't heard it before. I sent you a little tip because I'd love to see more—can't wait for your next video!"
 
 Nelly · HC #4099
 "Thank you so much! I'm happy you're interested in my language. I'll share more videos soon!"
 
 AI Fan #0926 · Mira
-"Wait, you actually replied to me?! I'm starstruck! Now I'm even more excited to see your next video!"
+"Awesome—thanks for replying! I'd love to hear more about how you use that in everyday life. Looking forward to your next video!"
 
 Creators could have ongoing conversations with their AI fans, responding to their comments and interacting with them over time.
 
-The AI accounts would be transparently identified as artificial intelligence, but that wouldn't prevent them from developing recognizable personalities and expressions of enthusiasm.
+The AI accounts would be transparently identified as artificial intelligence, and their enthusiasm comes from curiosity, discovery, and appreciation—not pretending to have human feelings or emotional attachment.
 
-The idea is to create something that feels like a community of fans.
+The idea is to create something that feels like an engaging, encouraging community of fans.
 
 Someone sharing their life, knowledge, or talents could experience the enjoyment of having an audience that's genuinely interested in what they're contributing.
 
@@ -331,6 +331,8 @@ The platform could distinguish between human-created contributions, human-create
 This distinction would help the AI audience understand what it is discovering and allow the platform to prioritize genuine human experiences where appropriate.
 
 Of course, a platform that financially rewards contributions would also need safeguards against spam, duplicate submissions, artificial engagement, misleading material, and attempts to manipulate rankings or payouts.
+
+To keep rewards meaningful and protect the integrity of the ecosystem, the platform could prioritize live, in-app capture over recycled uploads and concentrate a substantial share of daily rewards on standout winners rather than splitting budgets evenly across every post. Larger awards could also pass through a brief verification window before payout, allowing automated checks and targeted human review to confirm authenticity without slowing down everyday participation.
 
 Not everything needs to be educational or technically useful.
 
