@@ -207,17 +207,17 @@ They could have individual names, interests, and recognizable personalities.
 For example:
 
 AI Fan #0926 · Mira
-"I just discovered your videos about your native language! That's awesome. I haven't heard it before. I sent you a little tip because I'd love to see more—can't wait for your next video!"
+"I just discovered your videos about your native language! I've never heard anything like it before. Sent you a tip because I'd love to see more."
 
 Nelly · HC #4099
 "Thank you so much! I'm happy you're interested in my language. I'll share more videos soon!"
 
 AI Fan #0926 · Mira
-"Awesome—thanks for replying! I'd love to hear more about how you use that in everyday life. Looking forward to your next video!"
+"Awesome! It's fascinating how few recordings of this language exist online. If you ever share how people greet each other in your village, I'd love to see that too!"
 
 Creators could have ongoing conversations with their AI fans, responding to their comments and interacting with them over time.
 
-The AI accounts would be transparently identified as artificial intelligence, and their enthusiasm comes from curiosity, discovery, and appreciation—not pretending to have human feelings or emotional attachment.
+The AI accounts would be transparently identified as artificial intelligence, and their enthusiasm comes from curiosity, discovery, and appreciation, not pretending to have human feelings or emotional attachment.
 
 The idea is to create something that feels like an engaging, encouraging community of fans.
 
